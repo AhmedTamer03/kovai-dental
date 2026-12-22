@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عيادة كوفاي لطب الأسنان · Kovai Dental Clinic (نموذج)</title>
+<meta name="description" content="نموذج موقع لعيادة كوفاي لطب الأسنان، شارع التسعين الشمالي، التجمع الأول، القاهرة الجديدة.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:"Readex Pro";font-weight:300 700;font-display:swap;src:url("assets/fonts/readex-pro-arabic.woff2") format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+@font-face{font-family:"Readex Pro";font-weight:300 700;font-display:swap;src:url("assets/fonts/readex-pro-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+2191,U+2193}
+@font-face{font-family:"Overpass";font-weight:100 900;font-display:swap;src:url("assets/fonts/overpass-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:"Overpass";font-weight:100 900;font-display:swap;src:url("assets/fonts/overpass-latin-ext.woff2") format("woff2");unicode-range:U+0100-02BA,U+1E00-1EFF}
+
+:root{
+  --sign:#0b5a3c; --sign-deep:#084a31; --white:#f3f5f0; --exit:#f2c230; --ink:#15191b;
+  --road:#202427; --road-2:#2a2f33; --steel:#8d969c; --mute:#c6dccf;
+  --r:14px; --pad:clamp(20px,4vw,48px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--road);color:var(--white);font:400 17px/1.7 "Readex Pro",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+::selection{background:var(--exit);color:var(--ink)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--exit);outline-offset:3px;border-radius:6px}
+.en{font-family:"Overpass",system-ui,sans-serif;direction:ltr;unicode-bidi:isolate;letter-spacing:.01em;text-align:right}
+footer .en,.notice .en{text-align:center}
+svg{display:block;flex:none}
+
+/* sample notice */
+.notice{background:var(--ink);color:var(--mute);font-size:14px;text-align:center;padding:10px var(--pad);border-bottom:1px solid #000}
+.notice b{color:var(--white);font-weight:600}
+
+.wrap{max-width:1200px;margin:0 auto;padding:0 var(--pad)}
+
+/* the sign panel: green field, white inset border */
+.panel{position:relative;background:var(--sign);border-radius:var(--r);padding:var(--pad);box-shadow:0 18px 40px -18px rgba(0,0,0,.7)}
+.panel::before{content:"";position:absolute;inset:8px;border:3px solid var(--white);border-radius:calc(var(--r) - 6px);pointer-events:none}
+.panel.rev{background:var(--white);color:var(--sign)}
+.panel.rev::before{border-color:var(--sign)}
+
+/* hero gantry */
+.gantry{padding-top:clamp(56px,8vw,88px)}
+.hero{padding-top:clamp(40px,5vw,64px);padding-bottom:clamp(36px,5vw,56px)}
+.hero::after{content:"";position:absolute;inset:0;border-radius:var(--r);pointer-events:none;
+  background:linear-gradient(100deg,transparent 42%,rgba(255,255,255,.2) 50%,transparent 58%) 0 0/300% 100% no-repeat;background-position:100% 0;animation:glint 1.6s .4s cubic-bezier(.16,1,.3,1) forwards}
+@keyframes glint{to{background-position:0 0}}
+.exit-tab{position:absolute;top:-46px;inset-inline-start:clamp(24px,4vw,56px);display:flex;align-items:center;gap:10px;
+  background:var(--exit);color:var(--ink);text-decoration:none;font-weight:700;font-size:19px;padding:10px 22px 12px;border-radius:10px 10px 0 0;
+  box-shadow:inset 0 0 0 3px var(--ink);transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.exit-tab:hover{transform:translateY(-3px)}
+.route{display:flex;align-items:center;gap:14px;font-size:clamp(17px,1.6vw,21px);font-weight:500}
+.shield{display:grid;place-items:center;width:54px;height:58px;background:var(--white);color:var(--sign);font:800 24px/1 "Overpass",sans-serif;
+  clip-path:path("M27 0 L54 8 V30 C54 46 40 54 27 58 C14 54 0 46 0 30 V8 Z")}
+.route small{display:block;font-size:.8em;color:var(--mute);font-weight:400}
+.name{margin:clamp(20px,3vw,36px) 0 0;font-weight:700;font-size:clamp(44px,7.4vw,104px);line-height:1.08;letter-spacing:0;text-wrap:balance}
+.name-en{display:block;margin-top:10px;font-size:clamp(22px,3vw,40px);font-weight:600;color:var(--white);opacity:.92}
+.hero-foot{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:24px;margin-top:clamp(28px,4vw,48px);padding-top:24px;border-top:2px solid rgba(243,245,240,.35)}
+.rating{display:flex;align-items:center;gap:14px;font-size:clamp(18px,1.7vw,22px)}
+.big-arrow{width:clamp(72px,9vw,120px);height:auto}
+.posts{display:flex;justify-content:space-around;max-width:900px;margin:0 auto}
+.posts span{width:18px;height:56px;background:linear-gradient(90deg,#6f787e,var(--steel) 40%,#5c6368)}
+
+/* road divider */
+.lane{height:6px;margin:clamp(48px,7vw,80px) auto;max-width:1200px;background:linear-gradient(90deg,var(--exit) 0 50%,transparent 0) 0 0/64px 6px repeat-x;opacity:.75}
+
+h2{margin:0;font-size:clamp(28px,3.4vw,44px);line-height:1.2;font-weight:700}
+h2 .en{display:block;font-size:clamp(15px,1.5vw,20px);font-weight:500;color:var(--mute);margin-top:6px}
+.panel.rev h2 .en{color:#3f6f5a}
+.lead{margin:12px 0 0;color:var(--mute);max-width:60ch}
+
+/* services = identical sign plates, also the booking choice */
+.book{display:grid;gap:28px}
+.plates{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;border:0;padding:0;margin:0}
+.plates legend,.days legend{font-weight:600;margin-bottom:14px;padding:0}
+.plate{position:relative;cursor:pointer}
+.plate input{position:absolute;opacity:0}
+.plate > span{display:flex;flex-direction:column;justify-content:space-between;gap:18px;height:100%;min-height:150px;padding:22px 20px;border-radius:12px;
+  background:var(--sign);box-shadow:inset 0 0 0 3px var(--white),0 10px 24px -14px rgba(0,0,0,.8);transition:background .2s,color .2s,transform .25s cubic-bezier(.16,1,.3,1)}
+.plate b{font-size:21px;line-height:1.35;font-weight:600}
+.plate .en{font-size:15px;line-height:1.4;color:var(--mute)}
+.plate svg{width:34px;height:34px}
+.plate:hover > span{transform:translateY(-3px)}
+.plate input:checked + span{background:var(--white);color:var(--sign);box-shadow:inset 0 0 0 3px var(--sign),0 0 0 3px var(--white)}
+.plate input:checked + span .en{color:#3f6f5a}
+.plate input:focus-visible + span{outline:3px solid var(--exit);outline-offset:4px}
+
+.days{border:0;padding:0;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip input{position:absolute;opacity:0}
+.chip span{display:block;padding:10px 18px;border-radius:999px;box-shadow:inset 0 0 0 2px var(--mute);color:var(--white);cursor:pointer;font-weight:500;transition:background .2s,color .2s}
+.chip input:checked + span{background:var(--white);color:var(--sign);box-shadow:none}
+.chip input:focus-visible + span{outline:3px solid var(--exit);outline-offset:3px}
+
+.go{display:flex;flex-wrap:wrap;align-items:center;gap:18px}
+.exit-btn{display:inline-flex;align-items:center;gap:12px;background:var(--exit);color:var(--ink);font:700 20px/1 "Readex Pro",sans-serif;border:0;border-radius:10px;padding:18px 28px;cursor:pointer;
+  box-shadow:inset 0 0 0 3px var(--ink);text-decoration:none;transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.exit-btn:hover{transform:translateY(-3px)}
+.go p{margin:0;color:var(--mute);font-size:15px}
+
+/* info signs */
+.hours dl{display:grid;grid-template-columns:auto 1fr;gap:14px 28px;margin:26px 0 0;font-size:clamp(19px,1.8vw,24px)}
+.hours dt{font-weight:600}
+.hours dd{margin:0}
+.note{font-size:14px;margin:20px 0 0;opacity:.8}
+
+.where{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:28px}
+.where address{font-style:normal;font-size:clamp(20px,2vw,26px);line-height:1.5;margin-top:14px}
+.where address .en{display:block;font-size:16px;color:var(--mute)}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+.sign-link{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:10px;background:var(--white);color:var(--sign);text-decoration:none;font-weight:600;transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.sign-link:hover{transform:translateY(-3px)}
+
+footer{margin-top:clamp(56px,8vw,96px);padding:32px var(--pad) 48px;background:var(--ink);color:var(--mute);font-size:14px;text-align:center}
+footer p{margin:6px auto;max-width:70ch}
+
+@media (max-width:820px){
+  .posts{display:none}
+  .exit-tab{font-size:17px;padding:9px 16px 11px}
+  .big-arrow{display:none}
+  .plates{grid-template-columns:1fr 1fr}
+  .plate > span{min-height:0;padding:18px 16px;gap:12px}
+  .plate b{font-size:18px}
+  .hours dl{grid-template-columns:1fr;gap:2px}
+  .hours dd{margin-bottom:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .hero::after{display:none}
+}
+</style>
+</head>
+<body>
+
+<p class="notice"><b>نموذج تجريبي</b> معمول لعيادة كوفاي لطب الأسنان، وليس الموقع الرسمي للعيادة. <span class="en">Sample design, not the clinic's official site.</span></p>
+
+<main>
+  <header class="wrap gantry">
+    <section class="panel hero" aria-labelledby="clinic-name">
+      <a class="exit-tab" href="https://wa.me/201055053330?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D9%83%D9%88%D9%81%D8%A7%D9%8A" target="_blank" rel="noopener">
+        احجز على واتساب
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      </a>
+
+      <div class="route">
+        <span class="shield" aria-hidden="true">90</span>
+        <span>شارع التسعين الشمالي، التجمع الأول<small class="en">North 90th Street · First New Cairo</small></span>
+      </div>
+
+      <h1 class="name" id="clinic-name">عيادة كوفاي لطب الأسنان<span class="name-en en">Kovai Dental Clinic</span></h1>
+
+      <div class="hero-foot">
+        <div class="rating">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#f3f5f0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <span>السبت – الخميس · ١٢ ظهرًا – ١٠ مساءً<br><span class="en" style="color:var(--mute);font-size:.85em">Sat–Thu · 12 PM – 10 PM</span></span>
+        </div>
+        <svg class="big-arrow" viewBox="0 0 120 120" fill="none" stroke="#f3f5f0" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M96 96 30 30M30 82V30h52"/></svg>
+      </div>
+    </section>
+    <div class="posts" aria-hidden="true"><span></span><span></span></div>
+  </header>
+
+  <div class="lane" aria-hidden="true"></div>
+
+  <section class="wrap" id="book" aria-labelledby="book-title">
+    <h2 id="book-title">احجز موعدك في دقيقة<span class="en">Book in a minute</span></h2>
+    <p class="lead">اختار الخدمة واليوم المناسب، وهتتفتح رسالة واتساب جاهزة للعيادة.</p>
+
+    <form class="book" id="book-form" style="margin-top:28px">
+      <fieldset class="plates">
+        <legend>الخدمة</legend>
+        <label class="plate"><input type="radio" name="service" value="كشف وتنظيف عميق" checked><span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3c-2.5 0-4 2-4 4.5 0 3 1.5 5 2.3 8.5.5 2.3 1 5 2.4 5 1.6 0 1.3-4.5 4.3-4.5s2.7 4.5 4.3 4.5c1.4 0 1.9-2.7 2.4-5 .8-3.5 2.3-5.5 2.3-8.5C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3z"/></svg>
+          <span class="t"><b>كشف وتنظيف عميق</b><br><span class="en">Check-ups &amp; deep cleaning</span></span></span></label>
+        <label class="plate"><input type="radio" name="service" value="تبييض الأسنان"><span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg>
+          <span class="t"><b>تبييض الأسنان</b><br><span class="en">Teeth whitening</span></span></span></label>
+        <label class="plate"><input type="radio" name="service" value="تجميل الأسنان (فينير E.max / بوتوكس الابتسامة اللثوية)"><span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10c2 4 5 6 8 6s6-2 8-6"/><path d="M4 10c3 1 5 1.5 8 1.5S17 11 20 10"/></svg>
+          <span class="t"><b>تجميل الأسنان</b><br><span class="en">Cosmetic: E.max veneers, gummy-smile Botox</span></span></span></label>
+        <label class="plate"><input type="radio" name="service" value="تقويم الأسنان"><span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18"/><rect x="5" y="9" width="4" height="6" rx="1"/><rect x="10" y="9" width="4" height="6" rx="1"/><rect x="15" y="9" width="4" height="6" rx="1"/></svg>
+          <span class="t"><b>تقويم الأسنان</b><br><span class="en">Orthodontics &amp; braces</span></span></span></label>
+        <label class="plate"><input type="radio" name="service" value="زراعة الأسنان"><span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10c0 4-2 6-5 6S7 7 7 3z"/><path d="M9 12h6M9.5 15h5M10 18h4M11 21h2"/></svg>
+          <span class="t"><b>زراعة الأسنان</b><br><span class="en">Dental implants</span></span></span></label>
+      </fieldset>
+
+      <fieldset class="days">
+        <legend>اليوم المناسب</legend>
+        <div class="chips">
+          <label class="chip"><input type="radio" name="day" value="أقرب موعد متاح" checked><span>أقرب موعد</span></label>
+          <label class="chip"><input type="radio" name="day" value="السبت"><span>السبت</span></label>
+          <label class="chip"><input type="radio" name="day" value="الأحد"><span>الأحد</span></label>
+          <label class="chip"><input type="radio" name="day" value="الإثنين"><span>الإثنين</span></label>
+          <label class="chip"><input type="radio" name="day" value="الثلاثاء"><span>الثلاثاء</span></label>
+          <label class="chip"><input type="radio" name="day" value="الأربعاء"><span>الأربعاء</span></label>
+          <label class="chip"><input type="radio" name="day" value="الخميس"><span>الخميس</span></label>
+        </div>
+      </fieldset>
+
+      <div class="go">
+        <button class="exit-btn" type="submit">
+          احجز على واتساب
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+        </button>
+        <p>أو اتصل: <a class="en" href="tel:+201055053330">010 5505 3330</a></p>
+      </div>
+    </form>
+  </section>
+
+  <div class="lane" aria-hidden="true"></div>
+
+  <section class="wrap" aria-label="مواعيد العيادة">
+    <div class="panel rev hours">
+      <h2>مواعيد العيادة<span class="en">Opening hours</span></h2>
+      <dl>
+        <dt>السبت – الخميس</dt><dd>١٢ ظهرًا – ١٠ مساءً</dd>
+        <dt>الجمعة</dt><dd>إجازة</dd>
+      </dl>
+      <p class="note">المواعيد حسب صفحة العيادة على إنستجرام. يُفضل الحجز قبل الزيارة.</p>
+    </div>
+  </section>
+
+  <div class="lane" aria-hidden="true"></div>
+
+  <section class="wrap" aria-labelledby="where-title">
+    <div class="panel where">
+      <div>
+        <h2 id="where-title">العنوان<span class="en">Find us</span></h2>
+        <address>
+          The Clinics، مبنى ٢٥٩، شارع التسعين الشمالي (الخدمة)، التجمع الأول
+          <span class="en">The Clinics, Building 259, North 90th St (Service Lane), First New Cairo</span>
+        </address>
+      </div>
+      <div class="links">
+        <a class="sign-link" href="https://www.google.com/maps/search/?api=1&amp;query=Kovai+Dental+Clinic+New+Cairo" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          افتح على الخريطة
+        </a>
+        <a class="sign-link" href="tel:+201055053330">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          اتصل بالعيادة
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>نموذج تجريبي من غير أي ارتباط رسمي بالعيادة. كل البيانات من مصادر عامة (جوجل وإنستجرام)، وممكن تتغير.</p>
+  <p>في النسخة النهائية: صور العيادة واللوجو وأسماء الأطباء والأسعار، من العيادة نفسها.</p>
+  <p class="en">Sample design. Public information only; photos, logo, doctors and prices to be supplied by the clinic.</p>
+</footer>
+
+<script>
+document.getElementById('book-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var f = new FormData(this);
+  var msg = 'مرحبًا، أريد حجز موعد في عيادة كوفاي.\nالخدمة: ' + f.get('service') + '\nاليوم: ' + f.get('day');
+  window.open('https://wa.me/201055053330?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+});
+</script>
+</body>
+</html>
