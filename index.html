@@ -53,8 +53,8 @@ svg{display:block;flex:none}
 .shield{display:grid;place-items:center;width:54px;height:58px;background:var(--white);color:var(--sign);font:800 24px/1 "Overpass",sans-serif;
   clip-path:path("M27 0 L54 8 V30 C54 46 40 54 27 58 C14 54 0 46 0 30 V8 Z")}
 .route small{display:block;font-size:.8em;color:var(--mute);font-weight:400}
-.name{margin:clamp(20px,3vw,36px) 0 0;font-weight:700;font-size:clamp(44px,7.4vw,104px);line-height:1.08;letter-spacing:0;text-wrap:balance}
-.name-en{display:block;margin-top:10px;font-size:clamp(22px,3vw,40px);font-weight:600;color:var(--white);opacity:.92}
+.name{margin:clamp(20px,3vw,36px) 0 0;font-weight:800;font-size:clamp(46px,7.6vw,100px);line-height:1.02;letter-spacing:-.015em;text-wrap:balance}
+.name-ar{display:block;margin-top:14px;font-family:"Readex Pro",system-ui,sans-serif;direction:rtl;letter-spacing:0;font-size:clamp(24px,3.2vw,44px);font-weight:600;line-height:1.3;opacity:.92}
 .hero-foot{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:24px;margin-top:clamp(28px,4vw,48px);padding-top:24px;border-top:2px solid rgba(243,245,240,.35)}
 .rating{display:flex;align-items:center;gap:14px;font-size:clamp(18px,1.7vw,22px)}
 .big-arrow{width:clamp(72px,9vw,120px);height:auto}
@@ -147,12 +147,12 @@ footer p{margin:6px auto;max-width:70ch}
         <span>شارع التسعين الشمالي، التجمع الأول<small class="en">North 90th Street · First New Cairo</small></span>
       </div>
 
-      <h1 class="name" id="clinic-name">عيادة كوفاي لطب الأسنان<span class="name-en en">Kovai Dental Clinic</span></h1>
+      <h1 class="name en" id="clinic-name">Kovai Dental Clinic<span class="name-ar">عيادة كوفاي لطب الأسنان</span></h1>
 
       <div class="hero-foot">
         <div class="rating">
           <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#f3f5f0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-          <span>السبت – الخميس · ١٢ ظهرًا – ١٠ مساءً<br><span class="en" style="color:var(--mute);font-size:.85em">Sat–Thu · 12 PM – 10 PM</span></span>
+          <span>السبت – الخميس، ١٢ ظهرًا – ١٠ مساءً<br><span class="en" style="color:var(--mute);font-size:.85em">Sat–Thu · 12 PM – 10 PM</span></span>
         </div>
         <svg class="big-arrow" viewBox="0 0 120 120" fill="none" stroke="#f3f5f0" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M96 96 30 30M30 82V30h52"/></svg>
       </div>
